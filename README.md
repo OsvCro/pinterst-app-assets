@@ -1,0 +1,1 @@
+# pinterst-app-assets
